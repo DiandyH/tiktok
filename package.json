@@ -1,0 +1,17 @@
+{
+  "name": "tiktok-local-mvp",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:api": "npm --workspace @tiktok/api run dev",
+    "dev:mobile": "npm --workspace @tiktok/mobile run start",
+    "build:api": "npm --workspace @tiktok/api run build",
+    "lint:api": "npm --workspace @tiktok/api run lint",
+    "test:api": "npm --workspace @tiktok/api run test",
+    "seed:api": "npm --workspace @tiktok/api run seed"
+  }
+}
